@@ -1,0 +1,14 @@
+ <!-- JS Scripts -->
+    <script src="{{ asset('assets/js/jquery.min.js') }}"></script>
+    <script src="{{ asset('assets/js/bootstrap.bundle.min.js') }}"></script>
+    <script src="{{ asset('assets/js/jquery.sticky.js') }}"></script>
+    <script src="{{ asset('assets/js/click-scroll.js') }}"></script>
+    <script src="{{ asset('assets/js/animated-headline.js') }}"></script>
+    <script src="{{ asset('assets/js/modernizr.js') }}"></script>
+    <script src="{{ asset('assets/js/custom.js') }}"></script>
+    <script src="{{ asset('assets/js/animation.js') }}"></script>
+    <script src="{{ asset('assets/js/custom.chapter.js') }}"></script>
+    <script src="{{ asset('assets/js/isotope.js') }}"></script>
+    <script src="{{ asset('assets/js/owl.carousel.js') }}"></script>
+    <script src="{{ asset('assets/js/owl.chapter.js') }}"></script>
+    <script src="{{ asset('assets/js/counter.js') }}"></script>
